@@ -1,0 +1,16 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "iwork 主窗与桌宠窗的默认权限",
+  "windows": ["main", "pet", "notch"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-size",
+    "core:window:allow-set-ignore-cursor-events",
+    "core:window:allow-cursor-position",
+    "notification:default",
+    "dialog:allow-open",
+    "core:window:allow-set-theme"
+  ]
+}

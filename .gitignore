@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+data/*.db
+data/*.db-*
+data/worktrees/
+data/avatars/
+apps/desktop/src-tauri/target/
+apps/desktop/src-tauri/gen/
+.env
+.env.*
+!.env.example
+data/uploads/
+data/skills/
+
+# Tauri sidecar 产物(由 scripts/build-sidecar.sh 生成,勿入库)
+apps/desktop/src-tauri/binaries/
+apps/desktop/.sidecar-build/
+
+# Open-source pipeline internal audit artifacts (not for publication)
+FORK_REPORT.md
+SANITIZATION_REPORT.md

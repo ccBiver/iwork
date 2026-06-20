@@ -1,0 +1,14 @@
+# Use git CLI for crates that are fetched via git (more reliable behind proxies).
+[net]
+git-fetch-with-cli = true
+
+# If crates.io is slow or unreachable in your region, you can opt into a mirror
+# by uncommenting the lines below (example uses the rsproxy.cn mirror, popular in CN).
+# This is intentionally NOT enabled by default so contributors are not silently
+# routed through a third-party registry.
+#
+# [source.crates-io]
+# replace-with = 'rsproxy-sparse'
+#
+# [source.rsproxy-sparse]
+# registry = "sparse+https://rsproxy.cn/index/"

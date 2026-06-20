@@ -1,0 +1,19 @@
+{
+  "name": "iwork",
+  "private": true,
+  "version": "0.1.0",
+  "description": "iwork — agent workflow panel: manage, orchestrate and observe AI coding agents",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "start": "PATH=\"$HOME/.nvm/versions/node/v22.21.0/bin:$PATH\" npm run tauri dev -w @iwork/desktop",
+    "core": "npm run dev -w @iwork/core",
+    "desktop": "npm run dev -w @iwork/desktop",
+    "build": "npm run build -ws --if-present"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
